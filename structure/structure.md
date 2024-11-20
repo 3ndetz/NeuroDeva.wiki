@@ -1,4 +1,4 @@
-[Back](https://github.com/3ndetz/NeuroDeva.wiki/blob/1df6cb7895f7f3011ec1d01c5a51150bdaa7e96d/Home.md)
+[Back](../Home)
 
 TTS
 tts model

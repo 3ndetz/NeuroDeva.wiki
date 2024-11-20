@@ -1,9 +1,9 @@
 # NeuroDeva Project Wiki
 
 ## Architecture & Design
-- [Architecture Thinking & Discussion](structure/arch_think.md) - Service architecture proposals and discussion
-- [System Structure Overview](structure/structure.md) - Core system components and dependencies
-- [Original Architecture Documentation](structure/old_readme_architecture.md) - Legacy architecture documentation
+- [Architecture Thinking & Discussion](structure/arch_think) - Service architecture proposals and discussion
+- [System Structure Overview](structure/structure) - Core system components and dependencies
+- [Original Architecture Documentation](structure/old_readme_architecture) - Legacy architecture documentation
 
 ## Components
 ### Core Systems
@@ -23,5 +23,4 @@
 - Gradio web interface
 
 ## Additional Resources
-- [Original Project Context](../README.md)
 - [Habr Article](https://habr.com/ru/articles/812387/) (External)
